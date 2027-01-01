@@ -1,4 +1,5 @@
 # Omen-font
 
-just font for apps.
+Just a font for apps.
 
+![Omen Font](./IMG_0713.jpeg)
